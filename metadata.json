@@ -1,0 +1,8 @@
+{
+  "name": "Robotics Lab Viva Asker",
+  "description": "Flashcard testing app for AIT332 Robotics Lab viva questions",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
